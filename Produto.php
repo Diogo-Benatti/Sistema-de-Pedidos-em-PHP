@@ -3,10 +3,14 @@
 declare(strict_types=1);
 
     public class Produto{
-        public function __construct(
-            private string $nomeprod,
-            private float $preco, 
-        ){}
+
+         private string $nomeprod,
+         private float $preco, 
+
+        public function __construct( String $nomeprod, float $preco){
+                $this->nomeprod = $nomeprod;
+                $this->preco = $preco;
+        }
         public function setProduto(string $nomeprod): void{
             $this->nomeprod = $nomeprod;
         }
