@@ -4,7 +4,7 @@
  * devs... escolham suas classes:
  * Cliente    - BENATTI
  * Produto    - Otávio Adriano
- * Pedido     -
+ * Pedido     - Ana Clara 
  * ItemPedido -
  * Após commitar nao esqueça de atualizar o repositorio remoto!
  */
