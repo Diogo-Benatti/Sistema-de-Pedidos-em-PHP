@@ -4,8 +4,8 @@ declare(strict_types=1);
 
     final public class Produto{
 
-         private string $nomeprod,
-         private float $preco, 
+         private string $nomeprod;
+         private float $preco;
 
         public function __construct( String $nomeprod, float $preco){
                 $this->nomeprod = $nomeprod;
