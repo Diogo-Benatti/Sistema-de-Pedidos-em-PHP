@@ -5,6 +5,6 @@
  * Cliente    - BENATTI
  * Produto    - Otávio Adriano
  * Pedido     - Ana Clara 
- * ItemPedido -
+ * ItemPedido - Otávio Machado
  * Após commitar nao esqueça de atualizar o repositorio remoto!
  */
