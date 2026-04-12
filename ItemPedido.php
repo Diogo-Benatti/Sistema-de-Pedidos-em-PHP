@@ -28,6 +28,6 @@ final class ItemPedido {
     }
 
     public function getSubtotal(): float {
-        return $this->produto->getPreco() * $this->quantidade;
+        return $this->produto->getPreco() $this->quantidade;
     }
 }
