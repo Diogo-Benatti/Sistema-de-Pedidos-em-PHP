@@ -1,33 +1,47 @@
 <?php
 declare(strict_types=1);
 
+final class Pedido {
+    private string $numPedido;
+    private string $data;
+    private Cliente $cliente;
+    private array $itens = [];
 
-final class Pedido{
-  
-  private int $numpedido;
-  private int $data;
+    public function __construct(string $numPedido, string $data, Cliente $cliente) {
+        $this->numPedido = $numPedido;
+        $this->data = $data;
+        $this->cliente = $cliente;
+    }
 
+    public function enviarConfirmacao(Cliente $cliente): void {
+        mail($cliente->getEmail(), 'Pedido confirmado', 'Seu pedido ' . $this->numPedido);
+    }
 
-public function__constructor(string $numpedido, int$data){
-   this->numpedido = $numpedido;
-   this->data = $data;
-   }
+    public function adicionarItem(Produto $produto, int $quantidade): void {
+        $this->itens[] = new ItemPedido($produto, $quantidade);
+    }
 
-public function setNumPedido(string $numpedido): void{
-   this->numpedido = $numepedido;
-}
+    public function getTotal(): float {
+        $total = 0;
+        foreach ($this->itens as $item) {
+            $total += $item->getSubtotal();
+        }
+        return $total;
+    }
 
-public function getNumPedido(): int {
-   return $this->numpedido;
-}
+    public function getNumPedido(): string {
+        return $this->numPedido;
+    }
 
-public function setData(string $data): void{
-   this->data = $data;
-}
+    public function getData(): string {
+        return $this->data;
+    }
 
-public function getData(): int {
-   return $this->data;
-}
+    public function getCliente(): Cliente {
+        return $this->cliente;
+    }
 
-
+    public function getItens(): array {
+        return $this->itens;
+    }
 }

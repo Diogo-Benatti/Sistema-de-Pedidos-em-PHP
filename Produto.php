@@ -1,26 +1,20 @@
 <?php
-
 declare(strict_types=1);
 
-    final public class Produto{
+class Produto {
+    private string $nome;
+    private float $preco;
 
-         private string $nomeprod;
-         private float $preco;
-
-        public function __construct( String $nomeprod, float $preco){
-                $this->nomeprod = $nomeprod;
-                $this->preco = $preco;
-        }
-        public function setProduto(string $nomeprod): void{
-            $this->nomeprod = $nomeprod;
-        }
-        public function setPreco(float $preco): void{
-            $this->preco = $preco;
-        }
-        public function getProduto(): string{
-            return $this->nomeprod;
-        }
-        public function getPreco(): float{
-            return $this->preco;
-        }
+    public function __construct(string $nome, float $preco) {
+        $this->nome = $nome;
+        $this->preco = $preco;
     }
+
+    public function getNome(): string {
+        return $this->nome;
+    }
+
+    public function getPreco(): float {
+        return $this->preco;
+    }
+}

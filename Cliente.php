@@ -1,29 +1,20 @@
 <?php
 declare(strict_types=1);
-final class Cliente
-{
-    private String $nome;
-    private String $email;
+class Cliente {
+    private string $nome;
+    private string $email;
 
-    public function __construct (String $nome, String $email) {
+    public function __construct(string $nome, string $email) {
         $this->nome = $nome;
         $this->email = $email;
     }
 
-    public function getNome(): String {
+    public function getNome(): string {
         return $this->nome;
     }
 
-    public function getEmail(): String {
+    public function getEmail(): string {
         return $this->email;
     }
-
-    public function setNome(String $nome): void {
-        $this->nome = $nome;
-    }
-
-    public function setEmail(String $email): void {
-        $this->email = $email;
-    }
-
 }
+
